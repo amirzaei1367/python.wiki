@@ -22,28 +22,28 @@ There are unit tests to run for each homework. To make it automated, each unit t
 
 ## Numbers, Data Types
 
-### Task 1: Print Sum
+### Task 1: Print Sum (20 points)
 
 **Instructions:**
 Fill in the print statement so that the computer calculates and prints the sum of the numbers 11, 14, and 17.
 
 # 
 
-### Task 2: Print Hours
+### Task 2: Print Hours (20 points)
 
 **Instructions:**
 Fill in the print statement so that the computer calculates and prints the total number of hours in a year, by multiplying the number of hours in a day by the number of days in a year.
 
 # 
 
-### Task 3: Repeating Greeting
+### Task 3: Repeating Greeting (20 points)
 
 **Instructions:**
 Fill in the print statement so that the computer prints the string "Hello" multiplied by the number 11. *Does the output surprise you?*
 
 # 
 
-### Task 4: Convert String to Float
+### Task 4: Convert String to Float (20 points)
 
 **Instructions:**
 Modify the code to covert the string value to a float and print the type as:
@@ -52,7 +52,7 @@ Modify the code to covert the string value to a float and print the type as:
 
 #
 
-### Task 5: Un-stringify 
+### Task 5: Un-stringify (20 points)
 
 **Instructions:**
 Modify the code to print out the correct sum of the two numbers instead of concatinating the strings--WITHOUT removing the quotes. That is, the code should print:
