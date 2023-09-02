@@ -98,7 +98,3 @@ Calculate the total cost of all the tickets (mutiply *cost_per_ticket* by *num_t
     Enjoy <show_name>!
 
 # 
-
-### HINTS
-
-The unit tests act as the autograder. If everything passes, you will receive full credit! The tests look for exact answers, so you'll need to make sure the strings you use for printing results match exactly. Exact capitalization, punctuation, and spaces.
