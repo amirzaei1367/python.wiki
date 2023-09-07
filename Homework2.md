@@ -19,7 +19,7 @@ There are unit tests to run for each homework. To make it automated, each unit t
 
 ## Variables and Inputs
 
-### Task 1: Triple Double
+### Task 1: Triple Double (10 points)
 
 **Instructions:**
 Take the variable defined below and double it three times, each time storing the result back into the original variable. Print the final result.
@@ -28,7 +28,7 @@ Take the variable defined below and double it three times, each time storing the
 
 # 
 
-### Task 2: Value Swap
+### Task 2: Value Swap (10 points)
 
 **Instructions:**
 Print the values of the two variables defined below. Then, swap their values so that the first variable contains the original value of the second, and vice-versa. Print them again.
@@ -38,13 +38,13 @@ Print the values of the two variables defined below. Then, swap their values so 
 
 #
 
-### Task 3: Five and Two:
+### Task 3: Five and Two: (10 points)
 **Instructions:**
 Assign a variable named *five* to the value 3 and a variable named *two* to the value 7, and print the result of multiplying them together. Remember, there's nothing magic about variables' names to a computer, but choosing good ones makes your program much more readable by other humans.
 
 #
 
-### Task 4: Assign New Value
+### Task 4: Assign New Value (10 points)
 
 ** Instructions**
 Modify the code to assign the variable *current_year* to the current year (2021). Then print out the concatination of the variable to the end of the following string:
@@ -57,7 +57,7 @@ Expected output:
 
 #
 
-### Task 5: Input Birth Year
+### Task 5: Input Birth Year (20 points)
 
 **Instructions**
 Modify the code to have the variable *birth_year* receive its value as input from the terminal instead of being assigned 0.
@@ -74,7 +74,7 @@ Print the result---expected output:
 
 #
 
-### Task 6: Calculate Current Age:
+### Task 6: Calculate Current Age: (20 points)
 
 **Instructions**
 Calculate the person's age by subtracting *birth_year* from *current_year* (variables from last two tasks), and print out the result using the following string:
@@ -83,7 +83,7 @@ Calculate the person's age by subtracting *birth_year* from *current_year* (vari
 
 #
 
-### Task 7: Total Ticket Cost:
+### Task 7: Total Ticket Cost: (20 points)
 
 **Instructions**
 Receive as input from the terminal the following three items:
