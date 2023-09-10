@@ -2,10 +2,6 @@
 
 Complete the tasks below in **main.py**. All work must be done individually.
 
-**NOTE:** Remember to test your code before submitting!
-
-There are unit tests to run for each homework. To make it automated, each unit test looks for the exact output expected for each task. Makes sure all unit tests pass before submitting your homework.
-
 #
 
 ## Your Tasks
