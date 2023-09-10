@@ -6,7 +6,7 @@ Complete the tasks below in **main.py**. All work must be done individually.
 
 ## Your Tasks
 
-### Task 1: Sum List
+### Task 1: Sum List (10 points)
 
 **Instructions:**
 In **main.py** the following list is already defined:
@@ -19,7 +19,7 @@ Write some code that loops through the list and outputs the total sum of every n
 
 #
 
-### Task 2: RSVP Names
+### Task 2: RSVP Names (10 points)
 
 **Instructions:**
 Write code that does the following:
@@ -46,7 +46,7 @@ An example sequence of inputs:
 
 #
 
-### Task 3: Print If Greater Than 100
+### Task 3: Print If Greater Than 100 (10 points)
 
 **Instructions:**
 Write code that does the following:
@@ -78,7 +78,7 @@ An example sequence of inputs:
 
 #
 
-### Task 4: How Many Handshakes?
+### Task 4: How Many Handshakes? (30 points)
 
 **Instructions:**
 Get as input the number of people in the room. Then use a *For Loop* to calculate how many total handshakes would happen if each person shook everyone else's hand exactly once.
@@ -92,7 +92,7 @@ Example Execution:
 
 #
 
-### Task 5: Find All The 'E's!
+### Task 5: Find All The 'E's! (40 points)
 
 **Instructions:**
 Write code that does the following:
