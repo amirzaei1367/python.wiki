@@ -4,84 +4,122 @@ Complete the tasks below in **main.py**. All work must be done individually.
 
 **NOTE:** Remember to test your code before submitting!
 
+There are unit tests to run for each homework. To make it automated, each unit test looks for the exact output expected for each task. Makes sure all unit tests pass before submitting your homework.
+
 #
 
 ## Your Tasks
 
-
-### Task 1: Date Validator
-
-**Instructions:**
-Take three ints as input from the user, a year, a month, and a day (15pts). Then, verify that the date is valid. Conditions for a valid date:
-
-* The year is between 1900 and 2020 ()
-* The month is between 1 and 12
-* The day is between 1 and 31
-
-If the year is invalid, print "Invalid Year". Otherwise, print "Valid Year"
-
-If the month is invalid, print "Invalid Month". Otherwise, print "Valid Month"
-
-If the day is invalid, print "Invalid Day". Otherwise, print "Valid Day"
-
-**Example 1**
-##### Input:
-
-    What is the year?: 1999
-    What is the month?: 18
-    What is the day?: 4
-    
-##### Output:
-
-    Valid Year
-    Invalid Month
-    Valid Day
-    
-
-**Example 2**
-##### Input:
-
-    What is the year?: 300
-    What is the month?: 8
-    What is the day?: 32
-    
-##### Output:
-
-    Invalid Year
-    Valid Month
-    Invalid Day
-    
-# 
-
-### Task 2: Water State Determiner
+### Task 1: Sum List
 
 **Instructions:**
-Read in a string from the user called water_temp, and print out whether it is ice (temperature below 32), water (temperature between 32 and 212), or steam (temperature above 212), in the following format:
+In **main.py** the following list is already defined:
 
-    Water at that temperature is [state]
+     all_numbers = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
 
+Write some code that loops through the list and outputs the total sum of every number in the list. The output should be:
 
-**Example Run 1:**
-
-    What is the temperature of your water?: 250
-    Water at that temperature is steam
-
-**Example Run 2:**
-
-    What is the temperature of your water?: 45
-    Water at that temperature is water
+    Total sum is: 143
 
 #
 
-### Task 3: Print True
+### Task 2: RSVP Names
 
 **Instructions:**
-Modify the value of the boolean variables such that the conditional expression prints:
+Write code that does the following:
+* Get as input, the number of people in the party.
+* Use a *For Loop* to ask for each person's name (as input) and store each name in a list.
+* Loop through the list of names and print them out.
 
-    Boolean expression is True!
+An example sequence of inputs:
 
-**Note:** Do not modify the expression, only the value of the variables.
+    How many people in your party? 3
+    Enter name: Frodo
+    Enter name: Gandalf
+    Enter name: Gollum
+    The following are registered to attend:
+    Frodo
+    Gandalf
+    Gollum
 
-    (A or B) and (C or D) and not (A and not D)
+* If the list is empty (0 party members), then print the following:
 
-# 
+
+    How many people in your party? 0
+    No one is registered.
+
+#
+
+### Task 3: Print If Greater Than 100
+
+**Instructions:**
+Write code that does the following:
+* Get as input, the amount of numbers to input.
+* Use a *For Loop* to to ask for each number (as input) and store each number in a list.
+* Loop through the list of numbers and only print the numbers greater than 100.
+
+An example sequence of inputs:
+
+    How many numbers? 4
+    Enter a number: -57
+    Enter a number: 103
+    Enter a number: 42
+    Enter a number: 5323
+    103
+    5323
+
+* If *ALL* numbers in the list are less than 100, or the list is empty, then print:
+
+
+    How many numbers? 4
+    Enter a number: -57
+    Enter a number: 99
+    Enter a number: 42
+    Enter a number: 23
+    All numbers are less than 100!
+
+* **Hint:** When looping through each number to print (if over 100), use a boolean variable to keep track of whether or not you encountered at least one number greater than 100.
+
+#
+
+### Task 4: How Many Handshakes?
+
+**Instructions:**
+Get as input the number of people in the room. Then use a *For Loop* to calculate how many total handshakes would happen if each person shook everyone else's hand exactly once.
+
+Example Execution:
+
+    How many people in the room? 4
+    6 total handshakes.
+
+* **Hint:** Start small. Figure out how many handshakes with just 2 people, then 3, then 4. Do you see a pattern? Can you apply that pattern using a For Loop?
+
+#
+
+### Task 5: Find All The 'E's!
+
+**Instructions:**
+Write code that does the following:
+* Gets a sentence or phrase as input.
+* Use a *For Loop* to loop through each character in the string and count how many times *'e'* (or *'E'*) appears. It should not be case sensitive.
+* Use a list to store the *index* of each *'e'* in the string.
+* Print the number of e's found.
+* Print the list of indexes where e's are found in the string.
+
+Example Execution:
+
+    Enter a sentence or phrase: Hello Erin! I really enjoy Pie.
+    Found 'e' 5 times!
+    Indexes are: [1, 6, 15, 21, 29]
+
+Notice how the letter 'e' appears 5 times in the sentence (case insensitive)? Also notice that the list of indexes are for the input string. For example, index 1 refers to the second character in the input string, which is the first occurrence of the letter 'e'.
+
+Another Example:
+
+    Enter a sentence or phrase: Not today I think.
+    Found 'e' 0 times!
+    Indexes are: []
+
+**Hints:**
+* When looping through each character in the input string, you need to do so in a way that gives you the current index of the character you are considering. Perhaps something like *range* used with *len*.
+* Remember, this is case-insensitive. It should work for both lowercase ('e') and uppercase ('E').
