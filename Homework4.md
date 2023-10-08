@@ -1,3 +1,5 @@
+Complete the tasks below in main.py. All work must be done individually.
+
 # Problem 1 (50 points)
 Fill in the Line class methods to accept coordinates as a pair of tuples and return the slope and distance of the line.
 
