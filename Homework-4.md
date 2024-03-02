@@ -10,10 +10,12 @@ The Euclidean algorithm is an efficient method for finding the greatest common d
 Implement a function (called gcd_recursion) that calculates the Greatest Common Divisor (GCD) of two non-negative integers using the Euclidean algorithm recursively
 ```
 gcd_recursion(2, 6)
-2
-gcd_recursion(12, 18)
-6
 ```
+2
+```
+gcd_recursion(12, 18)
+```
+6
 
 ## part 2  (50 points)
 Implement a function (called gcd_iterative) that calculates the Greatest Common Divisor (GCD) of two non-negative integers using the  iterative approach
