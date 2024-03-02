@@ -1,4 +1,4 @@
-# Implementing the Euclidean Algorithm using Recursion
+# Greatest Common Divisor (GCD)
 ## Background:
 
 The Euclidean algorithm is an efficient method for finding the greatest common divisor (GCD) of two integers. It works by repeatedly applying the following rule:
