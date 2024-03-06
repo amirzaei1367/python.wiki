@@ -20,7 +20,7 @@ gcd_recursion(12, 18)
 ```
 gcd_recursion(1200, 2345)
 ```
-45
+5
 
 ## part 2  (50 points)
 Implement a function (called gcd_iterative) that calculates the Greatest Common Divisor (GCD) of two non-negative integers using the  iterative approach
