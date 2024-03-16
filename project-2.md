@@ -27,7 +27,7 @@
 * Include comments within your code to explain your logic and functionality.
 
 **Sample Run:**
-![](./amirzaei1367/python/project2/col.png)
+homework/project2/draw.png
 
 **Bonus: (40 points)**
 
