@@ -26,6 +26,6 @@
 * Submit your Python code file and a sample of the game log file.
 * Include comments within your code to explain your logic and functionality.
 
-**Bonus: (100 points)**
+**Bonus: (40 points)**
 
 Design a graphical user interface (GUI) using <a href="https://docs.python.org/3/library/tk.html" target="_blank">Tkinter</a> or <a href="https://streamlit.io" target="_blank"> streamlit </a> modules in python.
