@@ -23,7 +23,7 @@
 
 **Submission:**
 
-* Submit your Python code file.
+* Submit your Python code file and a sample of the game log file.
 * Include comments within your code to explain your logic and functionality.
 
 **Bonus: (100 points)**
