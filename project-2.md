@@ -33,6 +33,6 @@
 ![](https://github.com/amirzaei1367/python/blob/main/homework/project2/col.png)
 <br>**Row**<br>
 ![](https://github.com/amirzaei1367/python/blob/main/homework/project2/row.png)
-**Bonus: (40 points)**
+<br>**Bonus: (40 points)**
 
 Design a graphical user interface (GUI) using <a href="https://docs.python.org/3/library/tk.html" target="_blank">Tkinter</a> or <a href="https://streamlit.io" target="_blank"> streamlit </a> modules in python.
