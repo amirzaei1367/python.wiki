@@ -11,13 +11,13 @@
 **Player Input:**
 
 * Implement user input (using the input function) to allow players to choose their move (cell position).
-* Validate the user's input to ensure it's a valid cell number (1-9) and the chosen cell is empty.
+* Validate the user's input to ensure it's a valid cell number (1-(n x n)) and the chosen cell is empty.
 
 **Game Logic:**
 
 * Implement a loop that continues until a winner is declared or the board is full.
 * Within the loop, alternate turns between players (X and O).
-* Use conditional statements to check for winning conditions (horizontal, vertical, diagonal rows of three X's or O's).
+* Use conditional statements to check for winning conditions (horizontal, vertical, diagonal rows of n X's or O's).
 * If no winner is found after a turn, check for a tie (all cells filled).
 * Your code should log all the moves of the players to a file named game_logs.txt
 
@@ -27,6 +27,7 @@
 * Include comments within your code to explain your logic and functionality.
 
 **Sample Runs:**
+Assuming n is 3, then we have the following examples
 <br>**Draw**<br>
 ![](https://github.com/amirzaei1367/python/blob/main/homework/project2/draw.png)
 <br>**Col**<br>
